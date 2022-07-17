@@ -13,7 +13,7 @@
 <body>
   <table cellspacing="30">
     <tr>
-      <td><img src="D:\University\Web Notes\Images\profile1.jpg" alt="Ahmad's profile picture">
+      <td>[<img src="D:\University\Web Notes\Images\profile1.jpg" alt="Ahmad's profile picture">](https://github.com/MuhammadAhmad123a/CV.wiki.git)
       <!--To change shape of Images use CSS-->
       <!-- <p align=center>  <img src="D:\University\Web Notes\Images\profile1.jpg" height =50% width=80% alt="Ahmad's profile picture" >
     -->
