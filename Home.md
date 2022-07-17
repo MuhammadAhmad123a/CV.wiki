@@ -1,6 +1,4 @@
 
-![profile1](https://user-images.githubusercontent.com/109463707/179397868-65bfcfad-ba48-4206-b560-ff648097d014.jpg)
-
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 
